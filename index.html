@@ -174,7 +174,7 @@
   var SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyLYyd9iIjfggE1fzk612bSyPFb2Jv3H-2LWMAD9XlqfB9C7alAWULZJXHgZMC_Y4wP/exec";
   /* ▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲ */
 
-  var READY = SCRIPT_URL.indexOf("https://script.google.com/") === 0;
+  var READY = SCRIPT_URL.indexOf("script.google.com") !== -1;
 
   function picked(name) {
     var els = document.querySelectorAll('input[name="' + name + '"]:checked');
